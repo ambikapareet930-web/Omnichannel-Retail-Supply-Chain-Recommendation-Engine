@@ -1,0 +1,46 @@
+{
+  "best_params": {
+    "rank": 8,
+    "alpha": 1.0
+  },
+  "split": {
+    "train": 10224,
+    "validation": 1460,
+    "test": 2922
+  },
+  "ranking": {
+    "popularity": {
+      "precision@10": 0.04501607717041801,
+      "recall@10": 0.2504287245444802,
+      "ndcg@10": 0.14123564852934076,
+      "customers_evaluated": 311
+    },
+    "als": {
+      "precision@10": 0.09807073954983923,
+      "recall@10": 0.5396034297963558,
+      "ndcg@10": 0.35751137000642297,
+      "customers_evaluated": 311
+    },
+    "hybrid": {
+      "precision@10": 0.09292604501607717,
+      "recall@10": 0.5102893890675241,
+      "ndcg@10": 0.3386707848973869,
+      "customers_evaluated": 311
+    }
+  },
+  "in_stock_rate": {
+    "without_stock_filter": 0.8065,
+    "with_stock_filter": 1.0
+  },
+  "latency_ms": {
+    "median": 0.22289999998292842,
+    "p95": 1.324745000039225
+  },
+  "raw_events": 14856,
+  "clean_events": 14606,
+  "stream_simulation": {
+    "events_processed": 5000,
+    "stock_updates": 705,
+    "events_per_second": 228985
+  }
+}
